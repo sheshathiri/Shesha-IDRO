@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050810,50:0d2137,100:1a4a6b&height=260&section=header&text=SHESHA%20IDRO&fontSize=64&fontColor=00d4ff&fontAlignY=40&desc=Autonomous%20Aerial%20%26%20Ground%20Systems%20·%20Defence%20·%20Agriculture%20·%20Education&descAlignY=62&descColor=7ecfff&animation=twinkling" width="100%" alt="Shesha IDRO"/>
+<img src="assets/banner.png" width="100%" alt="Shesha IDRO"/>
 
 <img src="assets/hud.svg" width="100%" alt="Animated demo telemetry HUD"/>
 
