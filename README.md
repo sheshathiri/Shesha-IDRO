@@ -246,7 +246,7 @@ flowchart LR
 |---|---|---|
 | 🌐 Website | [idro.in](https://idro.in) | [idroeducation.com](https://www.idroeducation.com) |
 | 📧 Email | [contact@idro.in](mailto:contact@idro.in) | — |
-| 💬 WhatsApp | _add number_ | [Education enquiry](https://wa.me/919585674952) |
+| 💬 WhatsApp | [Defence enquiry](https://wa.me/919944805799) | [Education enquiry](https://wa.me/919585674952) |
 | 📱 Social | — | [Instagram](https://www.instagram.com/idroeducation/) · [YouTube](https://www.youtube.com/@idroeducation) · [Facebook](https://www.facebook.com/idroeducation) |
 | 📍 Location | India (HQ) | 72, Mettu Street, Puducherry 605502 |
 
